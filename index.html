@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>个人主页 | 你的名字</title>
+    <meta
+      name="description"
+      content="一个简洁、现代、适合展示个人介绍、作品和联系方式的主页。"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="#top" aria-label="返回首页">你的名字</a>
+      <nav class="nav" aria-label="主导航">
+        <a href="#about">关于</a>
+        <a href="#work">作品</a>
+        <a href="#contact">联系</a>
+      </nav>
+    </header>
+
+    <main id="top">
+      <section class="hero" aria-label="个人介绍">
+        <img
+          class="hero-image"
+          src="assets/hero-workspace.png"
+          alt="现代创意工作台背景"
+        />
+        <div class="hero-shade"></div>
+        <div class="hero-content">
+          <p class="eyebrow">个人主页 / Portfolio</p>
+          <h1>你好，我是你的名字。</h1>
+          <p class="hero-copy">
+            我关注设计、技术与真实问题之间的连接，喜欢把复杂想法整理成清晰、好用、可持续的作品。
+          </p>
+          <div class="hero-actions" aria-label="主要操作">
+            <a class="button primary" href="#work">查看作品</a>
+            <a class="button secondary" href="#contact">联系我</a>
+          </div>
+        </div>
+      </section>
+
+      <section id="about" class="section intro-section">
+        <div>
+          <p class="section-kicker">About</p>
+          <h2>把一句话介绍换成真正像你的版本。</h2>
+        </div>
+        <p>
+          这里可以写你的职业方向、正在学习或工作的领域、擅长的工具，以及你希望别人记住你的三个关键词。
+          页面结构已经搭好，你只需要替换文字和链接。
+        </p>
+      </section>
+
+      <section class="stats" aria-label="个人亮点">
+        <div>
+          <strong>3+</strong>
+          <span>核心技能</span>
+        </div>
+        <div>
+          <strong>8</strong>
+          <span>代表项目</span>
+        </div>
+        <div>
+          <strong>100%</strong>
+          <span>持续迭代</span>
+        </div>
+      </section>
+
+      <section id="work" class="section work-section">
+        <div class="section-heading">
+          <p class="section-kicker">Selected Work</p>
+          <h2>近期作品</h2>
+        </div>
+
+        <div class="work-grid">
+          <article class="work-card">
+            <span class="work-tag">Web</span>
+            <h3>项目名称一</h3>
+            <p>用两三句话说明这个项目解决了什么问题、你负责什么、最后产生了什么结果。</p>
+          </article>
+          <article class="work-card">
+            <span class="work-tag">Design</span>
+            <h3>项目名称二</h3>
+            <p>这里适合放设计稿、作品集案例、课程作业、产品原型或你最想展示的成果。</p>
+          </article>
+          <article class="work-card">
+            <span class="work-tag">Research</span>
+            <h3>项目名称三</h3>
+            <p>如果还没有正式作品，也可以放学习笔记、实验项目、读书整理或阶段性复盘。</p>
+          </article>
+        </div>
+      </section>
+
+      <section id="contact" class="contact-section">
+        <div>
+          <p class="section-kicker">Contact</p>
+          <h2>让别人知道怎样找到你。</h2>
+        </div>
+        <div class="contact-links">
+          <a href="mailto:you@example.com">you@example.com</a>
+          <a href="https://github.com/" target="_blank" rel="noreferrer">GitHub</a>
+          <a href="https://www.linkedin.com/" target="_blank" rel="noreferrer">LinkedIn</a>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <span>© <span id="year"></span> 你的名字</span>
+      <a href="#top">回到顶部</a>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
